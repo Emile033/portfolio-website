@@ -4,9 +4,9 @@
 
 \## Kleuren
 
-\- Achtergrond: #FFFFFF (wit)
+\- Achtergrond: #101722 (Donkerblauw)
 
-\- Tekst: #222222 (donkergrijs)
+\- Tekst: #FFFFFF (Wit)
 
 \- Navigatie: #1F2937 (donkerblauw)
 
